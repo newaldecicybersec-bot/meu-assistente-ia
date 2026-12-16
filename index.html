@@ -14,8 +14,8 @@
 body{font-family:Arial,Helvetica,sans-serif;color:#17233b;background:#f6f8fb;line-height:1.5}
 a{color:inherit}
 .topo{background:#04070f;color:#fff;text-align:center;padding:18px 16px 20px;border-bottom:3px solid #c9a227}
-.logo-caixa{width:min(360px,86vw);height:auto;margin:0 auto;overflow:hidden}
-.logo-caixa img{width:100%;height:100%;object-fit:cover;object-position:center 46%;display:block}
+.logo-caixa{width:min(320px,86vw);height:auto;margin:0 auto}
+.logo-caixa img{width:100%;height:auto;display:block}
 .logo-texto{color:#e8c766;letter-spacing:4px;font-weight:700;font-size:15px;margin-top:4px}
 .menu{margin-top:14px;display:flex;gap:22px;justify-content:center;flex-wrap:wrap;font-size:14px}
 .menu a{color:#dbe4f3;text-decoration:none}
@@ -44,7 +44,7 @@ button.buscar:hover{background:#e8c766}
 .grade{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .cartao{background:#fff;border-radius:16px;padding:28px;box-shadow:0 8px 28px rgba(20,35,60,.08)}
 .cartao h3{font-size:21px;margin-bottom:10px;color:#8a6d14}
-.destinos{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.destinos{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px}
 .destino{border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 8px 28px rgba(20,35,60,.10)}
 .destino img{width:100%;height:190px;object-fit:cover;display:block}
 .destino div{padding:18px}
@@ -58,10 +58,8 @@ button.buscar:hover{background:#e8c766}
 .rodape nav{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-bottom:16px}
 .rodape a{text-decoration:none}
 .rodape a:hover{color:#e8c766}
-@media(max-width:900px){.campos{grid-template-columns:1fr 1fr}.grade,.destinos{grid-template-columns:1fr 1fr}.hero{min-height:720px}}
-@media(max-width:560px){.campos,.grade,.destinos{grid-template-columns:1fr}.logo-texto{letter-spacing:2px;font-size:13px}}
-.logo-caixa{width:min(320px,86vw);margin:0 auto}
-.logo-caixa img{width:100%;height:auto;display:block}
+@media(max-width:900px){.campos{grid-template-columns:1fr 1fr}.grade{grid-template-columns:1fr 1fr}.hero{min-height:720px}}
+@media(max-width:560px){.campos,.grade{grid-template-columns:1fr}.logo-texto{letter-spacing:2px;font-size:13px}}
 </style>
 </head>
 <body>
@@ -78,9 +76,10 @@ button.buscar:hover{background:#e8c766}
 </header>
 <main>
 <section class="hero" id="buscar">
-<img class="foto ativa" src="https://images.pexels.com/photos/36900642/pexels-photo-36900642/free-photo-of-scenic-aerial-view-of-rio-de-janeiro-coastline.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920" alt="Praia do Rio de Janeiro">
+<img class="foto ativa" src="https://images.pexels.com/photos/9936642/pexels-photo-9936642/free-photo-of-silhouette-of-an-airplane-taking-off-against-a-vibrant-sunset-sky.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920" alt="Avião decolando ao amanhecer sobre o mar, com praia do Rio de Janeiro ao fundo">
 <img class="foto" src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&amp;fit=crop&amp;w=1920&amp;q=80" alt="Torre Eiffel em Paris">
 <img class="foto" src="https://images.pexels.com/photos/64271/queen-of-liberty-statue-of-liberty-new-york-liberty-statue-64271.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920" alt="Estátua da Liberdade em Nova York">
+<img class="foto" src="https://images.pexels.com/photos/27358607/pexels-photo-27358607/free-photo-of-the-view-of-the-city-of-jerusalem-from-the-top-of-a-hill.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920" alt="Jerusalém">
 <img class="foto" src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&amp;fit=crop&amp;w=1920&amp;q=80" alt="Coliseu de Roma">
 <div class="hero-conteudo">
 <h1>Sua próxima viagem começa com <span>passagens em conta</span></h1>
@@ -99,7 +98,7 @@ button.buscar:hover{background:#e8c766}
 <div id="resultado" role="status"></div>
 </form>
 </div>
-<div class="legenda" id="legenda">Praia do Rio de Janeiro, Brasil</div>
+<div class="legenda" id="legenda">Avião decolando sobre a praia do Rio de Janeiro ao amanhecer</div>
 </section>
 <section class="secao">
 <h2>Viajar bem, pagando menos</h2>
@@ -112,11 +111,12 @@ button.buscar:hover{background:#e8c766}
 </section>
 <section class="secao" id="destinos">
 <h2>Destinos que inspiram</h2>
-<p class="intro">Do Rio a Paris, de Nova York a Roma: diga o destino dos seus sonhos e a gente monta o caminho.</p>
+<p class="intro">Do Rio a Paris, de Nova York a Jerusalém e Roma: diga o destino dos seus sonhos e a gente monta o caminho.</p>
 <div class="destinos">
 <article class="destino"><img src="https://images.pexels.com/photos/36900642/pexels-photo-36900642/free-photo-of-scenic-aerial-view-of-rio-de-janeiro-coastline.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Praia do Rio de Janeiro"><div><h3>Rio de Janeiro</h3><p>Praia, sol e a Cidade Maravilhosa esperando por você.</p></div></article>
 <article class="destino"><img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Torre Eiffel em Paris"><div><h3>Paris</h3><p>A Torre Eiffel e as ruas mais charmosas da Europa.</p></div></article>
 <article class="destino"><img src="https://images.pexels.com/photos/64271/queen-of-liberty-statue-of-liberty-new-york-liberty-statue-64271.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Estátua da Liberdade em Nova York"><div><h3>Nova York</h3><p>A Estátua da Liberdade e a cidade que nunca dorme.</p></div></article>
+<article class="destino"><img src="https://images.pexels.com/photos/27358607/pexels-photo-27358607/free-photo-of-the-view-of-the-city-of-jerusalem-from-the-top-of-a-hill.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Jerusalém"><div><h3>Jerusalém</h3><p>História e fé na Cidade Santa, um destino inesquecível.</p></div></article>
 <article class="destino"><img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Coliseu de Roma"><div><h3>Roma</h3><p>O Coliseu e séculos de história em cada esquina.</p></div></article>
 </div>
 </section>
@@ -145,7 +145,7 @@ button.buscar:hover{background:#e8c766}
 </footer>
 <script>
 var fotos=document.querySelectorAll('.foto');
-var legendas=['Praia do Rio de Janeiro, Brasil','Torre Eiffel, Paris, França','Estátua da Liberdade, Nova York, Estados Unidos','Coliseu de Roma, Itália'];
+var legendas=['Avião decolando sobre a praia do Rio de Janeiro ao amanhecer','Torre Eiffel, Paris, França','Estátua da Liberdade, Nova York, Estados Unidos','Jerusalém','Coliseu de Roma, Itália'];
 var atual=0;
 setInterval(function(){
  fotos[atual].classList.remove('ativa');
