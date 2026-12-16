@@ -13,20 +13,19 @@
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Arial,Helvetica,sans-serif;color:#17233b;background:#f6f8fb;line-height:1.5}
 a{color:inherit}
-.topo{position:absolute;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:flex-start;padding:20px 44px;pointer-events:none}
-.logo{width:150px;text-align:center;pointer-events:auto}
-.logo img{width:150px;height:auto;display:block;mix-blend-mode:screen}
-.logo-texto{color:#e8c766;letter-spacing:2px;font-weight:700;font-size:10px;margin-top:2px;white-space:nowrap;text-shadow:0 1px 8px rgba(0,0,0,.7)}
-.menu{display:flex;gap:28px;align-items:center;flex-wrap:wrap;justify-content:flex-end;pointer-events:auto;margin-top:16px}
-.menu a{color:#fff;text-decoration:none;font-weight:700;font-size:15px;text-shadow:0 1px 10px rgba(0,0,0,.75)}
+.topo{position:absolute;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:8px 44px;background:rgba(5,15,34,.94);pointer-events:none}
+.logo{width:92px;text-align:center;pointer-events:auto}
+.logo img{width:92px;height:auto;display:block;mix-blend-mode:screen}
+.logo-texto{color:#e8c766;letter-spacing:1px;font-weight:700;font-size:7px;margin-top:1px;white-space:nowrap}
+.menu{display:flex;gap:28px;align-items:center;flex-wrap:wrap;justify-content:flex-end;pointer-events:auto}
+.menu a{color:#fff;text-decoration:none;font-weight:700;font-size:14px}
 .menu a:hover{color:#ffb26b}
-.menu a.botao{background:#ff6b00;color:#fff;padding:12px 22px;border-radius:999px;text-shadow:none;box-shadow:0 8px 22px rgba(0,0,0,.30)}
-.hero{position:relative;min-height:100vh;background:#07142e;overflow:hidden;padding:132px 52px 56px;color:#fff}
+.menu a.botao{background:#ff6b00;color:#fff;padding:9px 18px;border-radius:999px;box-shadow:0 8px 22px rgba(0,0,0,.30)}
+.hero{position:relative;min-height:100vh;background:#07142e;overflow:hidden;padding:112px 52px 54px;color:#fff}
 .foto{position:absolute;inset:0;opacity:0;transition:opacity 1.6s ease}
 .foto.ativa{opacity:1}
-.foto img.fundo{width:100%;height:100%;object-fit:cover;object-position:74% center;display:block}
-.foto img.aviao{position:absolute;right:0;top:0;width:72%;height:68%;object-fit:cover;object-position:center 30%;opacity:.96;-webkit-mask-image:linear-gradient(to top,transparent 0,black 34%),linear-gradient(to right,transparent 0,black 30%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to top,transparent 0,black 34%),linear-gradient(to right,transparent 0,black 30%);mask-composite:intersect}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,20,46,.98) 0%,rgba(7,20,46,.94) 32%,rgba(7,20,46,.62) 55%,rgba(7,20,46,.12) 80%,rgba(7,20,46,.20) 100%),linear-gradient(to top,rgba(7,20,46,.82) 0%,rgba(7,20,46,0) 42%)}
+.foto img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,20,46,.98) 0%,rgba(7,20,46,.95) 26%,rgba(7,20,46,.80) 44%,rgba(7,20,46,.42) 64%,rgba(7,20,46,.08) 84%,rgba(7,20,46,.16) 100%),linear-gradient(to top,rgba(7,20,46,.80) 0%,rgba(7,20,46,0) 42%)}
 .conteudo{position:relative;z-index:2;max-width:1180px;margin:0 auto}
 .texto{max-width:650px}
 .selo{display:inline-block;background:#ff6b00;color:#fff;font-size:12px;font-weight:800;letter-spacing:2px;padding:8px 14px;border-radius:999px;margin-bottom:22px}
@@ -74,12 +73,12 @@ button.buscar:hover{background:#ff7d1f}
 .axia-balao{background:#fff;color:#17233b;border-radius:16px 16px 4px 16px;box-shadow:0 14px 36px rgba(0,0,0,.30);padding:14px 16px;width:248px;font-size:14px;animation:axia-balao 3.2s ease-in-out infinite}
 .axia-balao b{display:block;color:#07142e;margin-bottom:4px}
 .axia-balao button{margin-top:10px;background:#ff6b00;color:#fff;border:0;border-radius:999px;padding:9px 14px;font-weight:800;cursor:pointer}
-.axia-botao{width:78px;height:78px;border-radius:50%;border:3px solid #ff7a1a;background:#07142e;padding:0;cursor:pointer;box-shadow:0 14px 36px rgba(0,0,0,.38);overflow:hidden;flex:0 0 auto;animation:axia-mexe 2.6s ease-in-out infinite;transform-origin:50% 88%}
+.axia-botao{width:72px;height:72px;border-radius:50%;border:3px solid #ff7a1a;background:#07142e;padding:0;cursor:pointer;box-shadow:0 14px 36px rgba(0,0,0,.38);overflow:hidden;flex:0 0 auto;animation:axia-mexe 2.6s ease-in-out infinite;transform-origin:50% 88%}
 .axia-botao img{width:100%;height:100%;object-fit:cover;display:block}
 .axia-online{position:absolute;right:4px;bottom:4px;width:18px;height:18px;border-radius:50%;background:#22c55e;border:3px solid #fff}
 @keyframes axia-mexe{0%,100%{transform:rotate(-5deg) translateY(0)}25%{transform:rotate(5deg) translateY(-5px)}50%{transform:rotate(-4deg) translateY(1px)}75%{transform:rotate(4deg) translateY(-3px)}}
 @keyframes axia-balao{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
-@media(max-width:980px){.hero{padding:122px 24px 48px}.topo{padding:16px 22px}.menu{display:none}.campos{grid-template-columns:1fr 1fr}button.buscar{grid-column:1/-1}.grade{grid-template-columns:1fr}.legenda{left:24px}.axia-balao{display:none}.axia-balao.aberto{display:block}}
+@media(max-width:980px){.hero{padding:104px 24px 48px}.topo{padding:8px 22px}.menu{display:none}.campos{grid-template-columns:1fr 1fr}button.buscar{grid-column:1/-1}.grade{grid-template-columns:1fr}.legenda{left:24px}.axia-balao{display:none}.axia-balao.aberto{display:block}}
 @media(max-width:560px){.campos{grid-template-columns:1fr}.numeros{gap:20px}}
 </style>
 </head>
@@ -96,11 +95,11 @@ button.buscar:hover{background:#ff7d1f}
 </header>
 <main>
 <section class="hero">
-<div class="foto ativa"><img class="fundo" src="https://images.pexels.com/photos/36900642/pexels-photo-36900642/free-photo-of-scenic-aerial-view-of-rio-de-janeiro-coastline.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920" alt="Praia do Rio de Janeiro com mar turquesa, cidade e morro ao fundo"><img class="aviao" src="https://images.pexels.com/photos/33787564/pexels-photo-33787564/free-photo-of-airplane-over-sugarloaf-mountain-in-rio-de-janeiro.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Avião decolando ao amanhecer sobre praia do Rio de Janeiro"></div>
-<div class="foto"><img class="fundo" src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&amp;fit=crop&amp;w=1920&amp;q=80" alt="Torre Eiffel em Paris"></div>
-<div class="foto"><img class="fundo" src="https://images.pexels.com/photos/64271/queen-of-liberty-statue-of-liberty-new-york-liberty-statue-64271.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Estátua da Liberdade em Nova York"></div>
-<div class="foto"><img class="fundo" src="https://images.pexels.com/photos/27358607/pexels-photo-27358607/free-photo-of-the-view-of-the-city-of-jerusalem-from-the-top-of-a-hill.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920" alt="Jerusalém"></div>
-<div class="foto"><img class="fundo" src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&amp;fit=crop&amp;w=1920&amp;q=80" alt="Coliseu de Roma"></div>
+<div class="foto ativa"><img src="1000114971_2_d3yc.jpg" alt="Avião no alto à direita decolando sobre praia do Rio de Janeiro ao amanhecer"></div>
+<div class="foto"><img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&amp;fit=crop&amp;w=1920&amp;q=80" alt="Torre Eiffel em Paris"></div>
+<div class="foto"><img src="https://images.pexels.com/photos/64271/queen-of-liberty-statue-of-liberty-new-york-liberty-statue-64271.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Estátua da Liberdade em Nova York"></div>
+<div class="foto"><img src="https://images.pexels.com/photos/27358607/pexels-photo-27358607/free-photo-of-the-view-of-the-city-of-jerusalem-from-the-top-of-a-hill.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920" alt="Jerusalém"></div>
+<div class="foto"><img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&amp;fit=crop&amp;w=1920&amp;q=80" alt="Coliseu de Roma"></div>
 <div class="conteudo">
 <div class="texto">
 <span class="selo">MELHORES PREÇOS EM SEGUNDOS</span>
