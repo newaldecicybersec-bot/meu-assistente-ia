@@ -44,7 +44,7 @@ a{color:inherit}
 .busca{position:relative;z-index:20;background:#fff;color:#17233b;border-radius:18px;padding:14px;box-shadow:0 20px 50px rgba(0,0,0,.40);margin-top:34px;width:min(880px,100%);overflow:visible}
 .busca .caixa-rodape{display:flex;gap:22px;flex-wrap:wrap;margin-top:12px;padding:12px 8px 4px;border-top:1px solid #e3eaf2;font-size:13px;color:#42526d;font-weight:700}
 .busca .caixa-rodape span::before{content:"✓ ";color:#ff6b00;font-weight:900}
-.legenda{position:absolute;z-index:3;left:44px;bottom:18px;font-size:13px;color:#fff;background:rgba(0,0,0,.42);padding:6px 13px;border-radius:999px}
+.tipo-viagem{display:flex;align-items:center;gap:10px;margin:2px 4px 12px;font-size:14px;font-weight:800;color:#17233b}.tipo-viagem select{font:inherit;font-weight:800;color:#17233b;background:#fff;border:2px solid #d7e0ec;border-radius:999px;padding:8px 34px 8px 14px;cursor:pointer}.tipo-viagem select:focus{outline:2px solid #ff6b00;border-color:#ff6b00} .legenda{position:absolute;z-index:3;left:44px;bottom:18px;font-size:13px;color:#fff;background:rgba(0,0,0,.42);padding:6px 13px;border-radius:999px}
 .secao{max-width:1120px;margin:0 auto;padding:64px 20px}
 .secao h2{font-size:34px;text-align:center;margin-bottom:12px}
 .secao p.intro{text-align:center;color:#52627d;max-width:760px;margin:0 auto 36px}
@@ -129,7 +129,7 @@ a{color:inherit}
 <div class="numero"><b>24h</b><span>atendimento e monitoramento de preços</span></div>
 </div>
 </div>
-<div class="busca" id="buscar">
+<div class="busca" id="buscar"> <div class="tipo-viagem"><label for="tipo-viagem">Tipo de viagem</label><select id="tipo-viagem" aria-label="Tipo de viagem"><option value="ida-volta" selected>Ida e volta</option><option value="so-ida">Só ida</option></select></div>
 <script async src="https://tpwdg.com/content?currency=brl&amp;trs=618826&amp;shmarker=823863&amp;locale=pt_br&amp;powered_by=true&amp;border_radius=0&amp;plain=true&amp;color_button=%2303a9f4&amp;color_button_text=%23ffffff&amp;color_background=%23ffffff&amp;color_text=%23000000&amp;color_border=%23000000&amp;promo_id=7879&amp;campaign_id=100&amp;searchUrl=www.aviasales.com%2Fsearch" charset="utf-8"></script>
 <div class="caixa-rodape"><span>Preços em tempo real</span><span>Atendimento humano</span><span>Mais de 500 companhias</span></div>
 </div>
