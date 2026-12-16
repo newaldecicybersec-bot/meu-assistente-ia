@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VOE — Meu Assistente Viagens IA | Passagens aéreas com milhas</title>
+<meta name="description" content="Passagens aéreas com preços bons usando milhas, atendimento humano e ajuda para montar a sua viagem.">
+<link rel="icon" href="favicon.ico">
+<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
+(function(){var script=document.createElement("script");script.async=1;script.setAttribute("data-cmp-ab","2");script.src='https://emrldtp.cc/NjE4ODI2.js?t=618826';document.head.appendChild(script);})();
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;color:#17233b;background:#f6f8fb;line-height:1.5}
+a{color:inherit}
+.topo{background:#04070f;color:#fff;text-align:center;padding:18px 16px 20px;border-bottom:3px solid #c9a227}
+.logo-caixa{width:min(360px,86vw);height:118px;margin:0 auto;overflow:hidden}
+.logo-caixa img{width:100%;height:100%;object-fit:cover;object-position:center 46%;display:block}
+.logo-texto{color:#e8c766;letter-spacing:4px;font-weight:700;font-size:15px;margin-top:4px}
+.menu{margin-top:14px;display:flex;gap:22px;justify-content:center;flex-wrap:wrap;font-size:14px}
+.menu a{color:#dbe4f3;text-decoration:none}
+.menu a:hover{color:#e8c766}
+.hero{position:relative;min-height:640px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#0a1526;color:#fff;text-align:center;padding:64px 18px}
+.foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.6s ease}
+.foto.ativa{opacity:1}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(3,8,20,.62),rgba(3,8,20,.48) 55%,rgba(3,8,20,.72))}
+.hero-conteudo{position:relative;z-index:2;max-width:980px;width:100%}
+.hero h1{font-size:clamp(34px,6vw,62px);line-height:1.08;text-shadow:0 2px 18px rgba(0,0,0,.55)}
+.hero h1 span{color:#e8c766}
+.hero p.sub{font-size:clamp(17px,2.4vw,22px);margin:18px auto 30px;max-width:760px;text-shadow:0 1px 10px rgba(0,0,0,.6)}
+.legenda{position:absolute;z-index:2;right:18px;bottom:14px;font-size:13px;color:#fff;background:rgba(0,0,0,.42);padding:5px 12px;border-radius:999px}
+.busca{background:#fff;color:#17233b;border-radius:18px;padding:22px;box-shadow:0 18px 45px rgba(0,0,0,.35);text-align:left}
+.busca h2{font-size:20px;margin-bottom:14px}
+.campos{display:grid;grid-template-columns:1.2fr 1.2fr 1fr 1fr .8fr auto;gap:12px;align-items:end}
+label{font-size:13px;font-weight:700;color:#42526d;display:block}
+input,select{width:100%;margin-top:6px;padding:13px 12px;border:1px solid #c8d2e0;border-radius:10px;font-size:15px;background:#fff;color:#17233b}
+button.buscar{background:#c9a227;color:#111;border:0;border-radius:10px;padding:14px 24px;font-size:16px;font-weight:800;cursor:pointer;white-space:nowrap}
+button.buscar:hover{background:#e8c766}
+.aviso{margin-top:14px;font-size:14px;color:#42526d}
+#resultado{display:none;margin-top:14px;background:#fff8df;border:1px solid #e8c766;border-radius:10px;padding:14px;font-size:15px}
+.secao{max-width:1120px;margin:0 auto;padding:64px 20px}
+.secao h2{font-size:34px;text-align:center;margin-bottom:12px}
+.secao p.intro{text-align:center;color:#52627d;max-width:760px;margin:0 auto 36px}
+.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cartao{background:#fff;border-radius:16px;padding:28px;box-shadow:0 8px 28px rgba(20,35,60,.08)}
+.cartao h3{font-size:21px;margin-bottom:10px;color:#8a6d14}
+.destinos{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.destino{border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 8px 28px rgba(20,35,60,.10)}
+.destino img{width:100%;height:190px;object-fit:cover;display:block}
+.destino div{padding:18px}
+.destino h3{font-size:19px;margin-bottom:6px}
+.destino p{color:#52627d;font-size:14px}
+.passos{background:#0a1526;color:#fff}
+.passos .cartao{background:#12213d;color:#e7edf8}
+.passos .cartao h3{color:#e8c766}
+.rodape{background:#04070f;color:#cbd6e8;text-align:center;padding:42px 20px}
+.rodape .logo-texto{margin-bottom:16px}
+.rodape nav{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-bottom:16px}
+.rodape a{text-decoration:none}
+.rodape a:hover{color:#e8c766}
+@media(max-width:900px){.campos{grid-template-columns:1fr 1fr}.grade,.destinos{grid-template-columns:1fr 1fr}.hero{min-height:720px}}
+@media(max-width:560px){.campos,.grade,.destinos{grid-template-columns:1fr}.logo-texto{letter-spacing:2px;font-size:13px}}
+</style>
+</head>
+<body>
+<header class="topo">
+<div class="logo-caixa"><img src="logo-voe.png" alt="Logomarca VOE dourada"></div>
+<div class="logo-texto">MEU ASSISTENTE VIAGENS IA</div>
+<nav class="menu">
+<a href="#buscar">Passagens aéreas</a>
+<a href="#destinos">Destinos</a>
+<a href="#como-funciona">Como funciona</a>
+<a href="quem-somos.html">Quem somos</a>
+<a href="fale-conosco.html">Fale conosco</a>
+</nav>
+</header>
+<main>
+<section class="hero" id="buscar">
+<img class="foto ativa" src="https://images.pexels.com/photos/36900642/pexels-photo-36900642/free-photo-of-scenic-aerial-view-of-rio-de-janeiro-coastline.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920" alt="Praia do Rio de Janeiro">
+<img class="foto" src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&amp;fit=crop&amp;w=1920&amp;q=80" alt="Torre Eiffel em Paris">
+<img class="foto" src="https://images.pexels.com/photos/64271/queen-of-liberty-statue-of-liberty-new-york-liberty-statue-64271.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920" alt="Estátua da Liberdade em Nova York">
+<img class="foto" src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&amp;fit=crop&amp;w=1920&amp;q=80" alt="Coliseu de Roma">
+<div class="hero-conteudo">
+<h1>Sua próxima viagem começa com <span>passagens em conta</span></h1>
+<p class="sub">Ajudamos você a encontrar passagens aéreas com preços bons usando milhas, com atendimento humano do começo ao fim da viagem.</p>
+<form class="busca" id="form-busca">
+<h2>Buscar passagens aéreas</h2>
+<div class="campos">
+<div><label for="origem">Origem</label><input id="origem" name="origem" type="text" placeholder="Ex.: São Paulo" required></div>
+<div><label for="destino">Destino</label><input id="destino" name="destino" type="text" placeholder="Ex.: Rio de Janeiro" required></div>
+<div><label for="ida">Data de ida</label><input id="ida" name="ida" type="date" required></div>
+<div><label for="volta">Data de volta</label><input id="volta" name="volta" type="date"></div>
+<div><label for="passageiros">Passageiros</label><select id="passageiros" name="passageiros"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6 ou mais</option></select></div>
+<button class="buscar" type="submit">Buscar voos</button>
+</div>
+<p class="aviso">Conte para onde quer ir: nossa equipe confere as melhores opções em dinheiro e em milhas para você.</p>
+<div id="resultado" role="status"></div>
+</form>
+</div>
+<div class="legenda" id="legenda">Praia do Rio de Janeiro, Brasil</div>
+</section>
+<section class="secao">
+<h2>Viajar bem, pagando menos</h2>
+<p class="intro">Somos uma agência de viagens feita por pessoas, para pessoas: cuidamos da sua passagem e acompanhamos você em cada etapa.</p>
+<div class="grade">
+<article class="cartao"><h3>Preços bons com milhas</h3><p>Comparamos tarifas em dinheiro e em milhas para encontrar a opção que cabe no seu bolso, sem você precisar garimpar sozinho.</p></article>
+<article class="cartao"><h3>Atendimento humano</h3><p>Você fala com gente de verdade, que entende o seu roteiro, tira dúvidas e ajuda se algo mudar no caminho.</p></article>
+<article class="cartao"><h3>Passagens aéreas sem complicação</h3><p>Voos nacionais e internacionais, datas flexíveis e ajuda para escolher horários, conexões e bagagem.</p></article>
+</div>
+</section>
+<section class="secao" id="destinos">
+<h2>Destinos que inspiram</h2>
+<p class="intro">Do Rio a Paris, de Nova York a Roma: diga o destino dos seus sonhos e a gente monta o caminho.</p>
+<div class="destinos">
+<article class="destino"><img src="https://images.pexels.com/photos/36900642/pexels-photo-36900642/free-photo-of-scenic-aerial-view-of-rio-de-janeiro-coastline.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Praia do Rio de Janeiro"><div><h3>Rio de Janeiro</h3><p>Praia, sol e a Cidade Maravilhosa esperando por você.</p></div></article>
+<article class="destino"><img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Torre Eiffel em Paris"><div><h3>Paris</h3><p>A Torre Eiffel e as ruas mais charmosas da Europa.</p></div></article>
+<article class="destino"><img src="https://images.pexels.com/photos/64271/queen-of-liberty-statue-of-liberty-new-york-liberty-statue-64271.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Estátua da Liberdade em Nova York"><div><h3>Nova York</h3><p>A Estátua da Liberdade e a cidade que nunca dorme.</p></div></article>
+<article class="destino"><img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Coliseu de Roma"><div><h3>Roma</h3><p>O Coliseu e séculos de história em cada esquina.</p></div></article>
+</div>
+</section>
+<section class="passos" id="como-funciona">
+<div class="secao">
+<h2>Como funciona</h2>
+<p class="intro" style="color:#cbd6e8">Simples, transparente e com acompanhamento humano.</p>
+<div class="grade">
+<article class="cartao"><h3>1. Conte o seu plano</h3><p>Informe origem, destino, datas e quantas pessoas vão viajar na caixa de busca acima.</p></article>
+<article class="cartao"><h3>2. Receba as melhores opções</h3><p>Nossa equipe compara preços em dinheiro e em milhas e apresenta as alternativas mais vantajosas.</p></article>
+<article class="cartao"><h3>3. Embarque tranquilo</h3><p>Você aprova, a gente emite a passagem e continua por perto até a sua volta.</p></article>
+</div>
+</div>
+</section>
+</main>
+<footer class="rodape">
+<div class="logo-texto">MEU ASSISTENTE VIAGENS IA</div>
+<nav>
+<a href="quem-somos.html">Quem somos</a>
+<a href="fale-conosco.html">Fale conosco</a>
+<a href="perguntas-frequentes.html">Perguntas frequentes</a>
+<a href="termos-de-uso.html">Termos de uso</a>
+<a href="politica-de-privacidade.html">Política de privacidade</a>
+</nav>
+<p>Passagens aéreas com milhas e atendimento humano para a sua próxima viagem.</p>
+</footer>
+<script>
+var fotos=document.querySelectorAll('.foto');
+var legendas=['Praia do Rio de Janeiro, Brasil','Torre Eiffel, Paris, França','Estátua da Liberdade, Nova York, Estados Unidos','Coliseu de Roma, Itália'];
+var atual=0;
+setInterval(function(){
+ fotos[atual].classList.remove('ativa');
+ atual=(atual+1)%fotos.length;
+ fotos[atual].classList.add('ativa');
+ document.getElementById('legenda').textContent=legendas[atual];
+},50000);
+document.getElementById('form-busca').addEventListener('submit',function(e){
+ e.preventDefault();
+ var origem=document.getElementById('origem').value;
+ var destino=document.getElementById('destino').value;
+ var ida=document.getElementById('ida').value;
+ var volta=document.getElementById('volta').value;
+ var passageiros=document.getElementById('passageiros').value;
+ var caixa=document.getElementById('resultado');
+ caixa.style.display='block';
+ caixa.textContent='Recebido! Vamos procurar voos de '+origem+' para '+destino+', ida em '+ida+(volta?', volta em '+volta:'')+', para '+passageiros+' passageiro(s), comparando preços em dinheiro e em milhas. Nossa equipe de atendimento humano confirma as melhores opções com você.';
+});
+</script>
+</body>
+</html>
