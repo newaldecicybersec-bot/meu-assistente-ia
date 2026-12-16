@@ -11,7 +11,7 @@
 </script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Arial,Helvetica,sans-serif;color:#17233b;background:#f6f8fb;line-height:1.5}
+body{font-family:Arial,Helvetica,sans-serif;color:#17233b;background:#f6f8fb;line-height:1.5;overflow-x:hidden}
 a{color:inherit}
 .topo{position:absolute;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:8px 44px;background:rgba(5,15,34,.94);pointer-events:none}
 .logo{width:92px;text-align:center;pointer-events:auto}
@@ -21,7 +21,7 @@ a{color:inherit}
 .menu a{color:#fff;text-decoration:none;font-weight:700;font-size:14px}
 .menu a:hover{color:#ffb26b}
 .menu a.botao{background:#ff6b00;color:#fff;padding:9px 18px;border-radius:999px;box-shadow:0 8px 22px rgba(0,0,0,.30)}
-.hero{position:relative;min-height:100vh;background:#07142e;overflow:hidden;padding:112px 44px 54px;color:#fff}
+.hero{position:relative;min-height:100vh;background:#07142e;overflow:visible;padding:112px 44px 54px;color:#fff}
 .foto{position:absolute;inset:0;opacity:0;transition:opacity 1.6s ease;background:#07142e;overflow:hidden}
 .foto.ativa{opacity:1}
 .foto img{width:100%;height:100%;object-fit:cover;object-position:70% 45%;display:block}
@@ -41,7 +41,7 @@ a{color:inherit}
 .numeros{display:flex;gap:38px;flex-wrap:wrap;margin:28px 0 8px}
 .numero b{display:block;font-size:34px;color:#ff7a1a;line-height:1;text-shadow:0 1px 12px rgba(0,0,0,.5)}
 .numero span{display:block;color:#e2eaf7;font-size:13px;max-width:155px;margin-top:7px;text-shadow:0 1px 10px rgba(0,0,0,.7)}
-.busca{background:#fff;color:#17233b;border-radius:18px;padding:14px;box-shadow:0 20px 50px rgba(0,0,0,.40);margin-top:34px;max-width:1120px;overflow:hidden}
+.busca{position:relative;z-index:20;background:#fff;color:#17233b;border-radius:18px;padding:14px;box-shadow:0 20px 50px rgba(0,0,0,.40);margin-top:34px;max-width:1120px;overflow:visible}
 .busca .caixa-rodape{display:flex;gap:22px;flex-wrap:wrap;margin-top:12px;padding:12px 8px 4px;border-top:1px solid #e3eaf2;font-size:13px;color:#42526d;font-weight:700}
 .busca .caixa-rodape span::before{content:"✓ ";color:#ff6b00;font-weight:900}
 .legenda{position:absolute;z-index:3;left:44px;bottom:18px;font-size:13px;color:#fff;background:rgba(0,0,0,.42);padding:6px 13px;border-radius:999px}
@@ -59,7 +59,7 @@ a{color:inherit}
 .servico a:hover{background:#ff7d1f}
 .destinos{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px}
 .destino{border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 8px 28px rgba(20,35,60,.10)}
-.destino img{width:100%;height:190px;object-fit:cover;display:block}
+.destino img{width:100%;height:190px;object-fit:cover;object-position:center 25%;display:block}
 .destino div{padding:18px}
 .destino h3{font-size:19px;margin-bottom:6px}
 .destino p{color:#52627d;font-size:14px}
@@ -96,7 +96,7 @@ a{color:inherit}
 @keyframes axia-mexe{0%,100%{transform:rotate(-5deg) translateY(0)}25%{transform:rotate(5deg) translateY(-5px)}50%{transform:rotate(-4deg) translateY(1px)}75%{transform:rotate(4deg) translateY(-3px)}}
 @keyframes axia-balao{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
 @media(max-width:980px){.hero{padding:104px 24px 48px}.topo{padding:8px 22px}.menu{display:none}.grade{grid-template-columns:1fr}.legenda{left:24px}.axia-balao{display:none}.axia-balao.aberto{display:block}.alertas-caixa{flex-direction:column;text-align:center}.alertas-texto p{margin:0 auto}.rodape-grade{grid-template-columns:1fr}}
-@media(max-width:560px){.numeros{gap:20px}}
+@media(max-width:560px){.numeros{gap:20px}.hero{padding:104px 16px 64px}.busca{padding:10px}.legenda{left:16px}.topo{padding:8px 16px}.axia{right:14px;bottom:14px}.axia-balao{width:220px}}
 </style>
 </head>
 <body>
