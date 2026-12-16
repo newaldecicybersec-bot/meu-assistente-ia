@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VOE — Meu Assistente Viagens IA | Passagens aéreas com milhas</title>
-<meta name="description" content="Passagens aéreas com preços bons usando milhas, atendimento humano e ajuda para montar a sua viagem.">
+<title>VOE — Meu Assistente Viagens IA | Compare passagens aéreas</title>
+<meta name="description" content="Compare passagens aéreas de centenas de sites num só lugar, com atendimento humano e preços em tempo real.">
 <link rel="icon" href="favicon.ico">
 <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
 (function(){var script=document.createElement("script");script.async=1;script.setAttribute("data-cmp-ab","2");script.src='https://emrldtp.cc/NjE4ODI2.js?t=618826';document.head.appendChild(script);})();
@@ -13,92 +13,115 @@
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Arial,Helvetica,sans-serif;color:#17233b;background:#f6f8fb;line-height:1.5}
 a{color:inherit}
-.topo{background:#04070f;color:#fff;text-align:center;padding:18px 16px 20px;border-bottom:3px solid #c9a227}
-.logo-caixa{width:min(320px,86vw);height:auto;margin:0 auto}
-.logo-caixa img{width:100%;height:auto;display:block}
-.logo-texto{color:#e8c766;letter-spacing:4px;font-weight:700;font-size:15px;margin-top:4px}
-.menu{margin-top:14px;display:flex;gap:22px;justify-content:center;flex-wrap:wrap;font-size:14px}
-.menu a{color:#dbe4f3;text-decoration:none}
-.menu a:hover{color:#e8c766}
-.hero{position:relative;min-height:640px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#0a1526;color:#fff;text-align:center;padding:64px 18px}
-.foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.6s ease}
-.foto.ativa{opacity:1}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(3,8,20,.62),rgba(3,8,20,.48) 55%,rgba(3,8,20,.72))}
-.hero-conteudo{position:relative;z-index:2;max-width:980px;width:100%}
-.hero h1{font-size:clamp(34px,6vw,62px);line-height:1.08;text-shadow:0 2px 18px rgba(0,0,0,.55)}
-.hero h1 span{color:#e8c766}
-.hero p.sub{font-size:clamp(17px,2.4vw,22px);margin:18px auto 30px;max-width:760px;text-shadow:0 1px 10px rgba(0,0,0,.6)}
-.legenda{position:absolute;z-index:2;right:18px;bottom:14px;font-size:13px;color:#fff;background:rgba(0,0,0,.42);padding:5px 12px;border-radius:999px}
-.busca{background:#fff;color:#17233b;border-radius:18px;padding:22px;box-shadow:0 18px 45px rgba(0,0,0,.35);text-align:left}
-.busca h2{font-size:20px;margin-bottom:14px}
-.campos{display:grid;grid-template-columns:1.2fr 1.2fr 1fr 1fr .8fr auto;gap:12px;align-items:end}
+.topo{position:absolute;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:flex-start;padding:18px 34px;pointer-events:none}
+.logo{width:132px;text-align:center;pointer-events:auto}
+.logo img{width:132px;height:auto;display:block}
+.logo-texto{color:#e8c766;letter-spacing:2px;font-weight:700;font-size:9px;margin-top:2px;white-space:nowrap}
+.menu{display:flex;gap:24px;align-items:center;flex-wrap:wrap;justify-content:flex-end;pointer-events:auto;margin-top:12px}
+.menu a{color:#fff;text-decoration:none;font-weight:700;font-size:15px;text-shadow:0 1px 8px rgba(0,0,0,.65)}
+.menu a:hover{color:#ffb26b}
+.menu a.botao{background:#ff6b00;color:#fff;padding:11px 20px;border-radius:999px;text-shadow:none;box-shadow:0 8px 22px rgba(0,0,0,.28)}
+.menu a.botao:hover{background:#ff7d1f}
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:100vh;background:#07142e}
+.painel{background:linear-gradient(160deg,#0a1d42 0%,#07142e 58%,#050f22 100%);color:#fff;padding:128px 52px 48px;display:flex;flex-direction:column;justify-content:center}
+.selo{display:inline-block;align-self:flex-start;background:#ff6b00;color:#fff;font-size:12px;font-weight:800;letter-spacing:2px;padding:8px 14px;border-radius:999px;margin-bottom:22px}
+.painel h1{font-size:clamp(38px,4.2vw,58px);line-height:1.08;max-width:620px}
+.painel h1 span{color:#ff7a1a}
+.painel p.sub{color:#d7e1f2;font-size:17px;margin:20px 0 6px;max-width:580px}
+.numeros{display:flex;gap:34px;flex-wrap:wrap;margin:26px 0 30px}
+.numero b{display:block;font-size:32px;color:#ff7a1a;line-height:1}
+.numero span{display:block;color:#d7e1f2;font-size:13px;max-width:150px;margin-top:7px}
+.busca{background:#fff;color:#17233b;border-radius:18px;padding:22px;box-shadow:0 18px 45px rgba(0,0,0,.35)}
+.abas{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.aba{border:1px solid #d7dee9;background:#f2f5f9;color:#24344f;padding:9px 16px;border-radius:999px;cursor:pointer;font-weight:700;font-size:14px}
+.aba.ativa{background:#07142e;color:#fff;border-color:#07142e}
+.campos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 label{font-size:13px;font-weight:700;color:#42526d;display:block}
 input,select{width:100%;margin-top:6px;padding:13px 12px;border:1px solid #c8d2e0;border-radius:10px;font-size:15px;background:#fff;color:#17233b}
-button.buscar{background:#c9a227;color:#111;border:0;border-radius:10px;padding:14px 24px;font-size:16px;font-weight:800;cursor:pointer;white-space:nowrap}
-button.buscar:hover{background:#e8c766}
-.aviso{margin-top:14px;font-size:14px;color:#42526d}
-#resultado{display:none;margin-top:14px;background:#fff8df;border:1px solid #e8c766;border-radius:10px;padding:14px;font-size:15px}
+input:disabled{background:#eef2f7;color:#8a97a8}
+button.buscar{grid-column:1/-1;background:#ff6b00;color:#fff;border:0;border-radius:10px;padding:15px 24px;font-size:17px;font-weight:800;cursor:pointer}
+button.buscar:hover{background:#ff7d1f}
+.caixa-rodape{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;padding-top:14px;border-top:1px solid #e3eaf2;font-size:13px;color:#42526d;font-weight:700}
+.caixa-rodape span::before{content:"✓ ";color:#ff6b00;font-weight:900}
+#resultado{display:none;margin-top:14px;background:#fff4e8;border:1px solid #ffb26b;border-radius:10px;padding:14px;font-size:15px}
+.slide{position:relative;overflow:hidden;background:#0a1526;min-height:100vh}
+.foto{position:absolute;inset:0;opacity:0;transition:opacity 1.6s ease}
+.foto.ativa{opacity:1}
+.foto img.fundo{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.foto img.aviao{position:absolute;right:0;top:0;width:100%;height:62%;object-fit:cover;object-position:center 30%;opacity:.94;-webkit-mask-image:linear-gradient(to top,transparent 0,black 34%);mask-image:linear-gradient(to top,transparent 0,black 34%)}
+.legenda{position:absolute;z-index:3;right:18px;bottom:16px;font-size:13px;color:#fff;background:rgba(0,0,0,.45);padding:6px 13px;border-radius:999px}
 .secao{max-width:1120px;margin:0 auto;padding:64px 20px}
 .secao h2{font-size:34px;text-align:center;margin-bottom:12px}
 .secao p.intro{text-align:center;color:#52627d;max-width:760px;margin:0 auto 36px}
 .grade{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .cartao{background:#fff;border-radius:16px;padding:28px;box-shadow:0 8px 28px rgba(20,35,60,.08)}
-.cartao h3{font-size:21px;margin-bottom:10px;color:#8a6d14}
+.cartao h3{font-size:21px;margin-bottom:10px;color:#d95d00}
 .destinos{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px}
 .destino{border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 8px 28px rgba(20,35,60,.10)}
 .destino img{width:100%;height:190px;object-fit:cover;display:block}
 .destino div{padding:18px}
 .destino h3{font-size:19px;margin-bottom:6px}
 .destino p{color:#52627d;font-size:14px}
-.passos{background:#0a1526;color:#fff}
-.passos .cartao{background:#12213d;color:#e7edf8}
-.passos .cartao h3{color:#e8c766}
-.rodape{background:#04070f;color:#cbd6e8;text-align:center;padding:42px 20px}
-.rodape .logo-texto{margin-bottom:16px}
+.passos{background:#07142e;color:#fff}
+.passos .cartao{background:#10244a;color:#e7edf8}
+.passos .cartao h3{color:#ff7a1a}
+.rodape{background:#050f22;color:#cbd6e8;text-align:center;padding:42px 20px}
+.rodape .logo-texto{font-size:13px;letter-spacing:4px;margin-bottom:16px}
 .rodape nav{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-bottom:16px}
 .rodape a{text-decoration:none}
-.rodape a:hover{color:#e8c766}
-@media(max-width:900px){.campos{grid-template-columns:1fr 1fr}.grade{grid-template-columns:1fr 1fr}.hero{min-height:720px}}
-@media(max-width:560px){.campos,.grade{grid-template-columns:1fr}.logo-texto{letter-spacing:2px;font-size:13px}}
+.rodape a:hover{color:#ffb26b}
+@media(max-width:980px){.hero{grid-template-columns:1fr}.slide{order:-1;min-height:52vh}.painel{padding:36px 24px 44px}.topo{padding:14px 20px}.menu{display:none}.grade{grid-template-columns:1fr}}
+@media(max-width:560px){.campos{grid-template-columns:1fr}.numeros{gap:20px}}
 </style>
 </head>
 <body>
 <header class="topo">
-<div class="logo-caixa"><img src="logo-voe.png" alt="Logomarca VOE dourada"></div>
-<div class="logo-texto">MEU ASSISTENTE VIAGENS IA</div>
+<div class="logo"><img src="logo-voe.png" alt="Logomarca VOE dourada"><div class="logo-texto">MEU ASSISTENTE VIAGENS IA</div></div>
 <nav class="menu">
-<a href="#buscar">Passagens aéreas</a>
-<a href="#destinos">Destinos</a>
+<a href="#buscar">Resultados</a>
 <a href="#como-funciona">Como funciona</a>
-<a href="quem-somos.html">Quem somos</a>
-<a href="fale-conosco.html">Fale conosco</a>
+<a href="#destinos">Ofertas</a>
+<a href="perguntas-frequentes.html">FAQ</a>
+<a class="botao" href="#buscar">Buscar voos</a>
 </nav>
 </header>
 <main>
-<section class="hero" id="buscar">
-<img class="foto ativa" src="https://images.pexels.com/photos/9936642/pexels-photo-9936642/free-photo-of-silhouette-of-an-airplane-taking-off-against-a-vibrant-sunset-sky.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920" alt="Avião decolando ao amanhecer sobre o mar, com praia do Rio de Janeiro ao fundo">
-<img class="foto" src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&amp;fit=crop&amp;w=1920&amp;q=80" alt="Torre Eiffel em Paris">
-<img class="foto" src="https://images.pexels.com/photos/64271/queen-of-liberty-statue-of-liberty-new-york-liberty-statue-64271.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920" alt="Estátua da Liberdade em Nova York">
-<img class="foto" src="https://images.pexels.com/photos/27358607/pexels-photo-27358607/free-photo-of-the-view-of-the-city-of-jerusalem-from-the-top-of-a-hill.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920" alt="Jerusalém">
-<img class="foto" src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&amp;fit=crop&amp;w=1920&amp;q=80" alt="Coliseu de Roma">
-<div class="hero-conteudo">
-<h1>Sua próxima viagem começa com <span>passagens em conta</span></h1>
-<p class="sub">Ajudamos você a encontrar passagens aéreas com preços bons usando milhas, com atendimento humano do começo ao fim da viagem.</p>
+<section class="hero">
+<div class="painel" id="buscar">
+<span class="selo">MELHORES PREÇOS EM SEGUNDOS</span>
+<h1>Compare passagens aéreas de <span>centenas de sites</span> num só lugar</h1>
+<p class="sub">Comparamos companhias aéreas e agências online do Brasil e do mundo, mostramos os preços lado a lado e você compra direto no site da companhia. Simples assim.</p>
+<div class="numeros">
+<div class="numero"><b>+300</b><span>lojas e companhias comparadas</span></div>
+<div class="numero"><b>0</b><span>taxas, você paga só o voo</span></div>
+<div class="numero"><b>24h</b><span>atendimento e monitoramento de preços</span></div>
+</div>
 <form class="busca" id="form-busca">
-<h2>Buscar passagens aéreas</h2>
+<div class="abas">
+<button class="aba ativa" type="button" data-tipo="ida-volta">Ida e volta</button>
+<button class="aba" type="button" data-tipo="so-ida">Só ida</button>
+<button class="aba" type="button" data-tipo="varios">Vários destinos</button>
+</div>
 <div class="campos">
-<div><label for="origem">Origem</label><input id="origem" name="origem" type="text" placeholder="Ex.: São Paulo" required></div>
-<div><label for="destino">Destino</label><input id="destino" name="destino" type="text" placeholder="Ex.: Rio de Janeiro" required></div>
-<div><label for="ida">Data de ida</label><input id="ida" name="ida" type="date" required></div>
-<div><label for="volta">Data de volta</label><input id="volta" name="volta" type="date"></div>
-<div><label for="passageiros">Passageiros</label><select id="passageiros" name="passageiros"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6 ou mais</option></select></div>
+<div><label for="origem">Origem</label><input id="origem" name="origem" type="text" placeholder="De onde?" required></div>
+<div><label for="destino">Destino</label><input id="destino" name="destino" type="text" placeholder="Para onde?" required></div>
+<div><label for="ida">Ida</label><input id="ida" name="ida" type="date" required></div>
+<div><label for="volta">Volta</label><input id="volta" name="volta" type="date"></div>
+<div><label for="passageiros">Passageiros</label><select id="passageiros" name="passageiros"><option>1 passageiro</option><option>2 passageiros</option><option>3 passageiros</option><option>4 passageiros</option><option>5 passageiros</option><option>6 ou mais</option></select></div>
 <button class="buscar" type="submit">Buscar voos</button>
 </div>
-<p class="aviso">Conte para onde quer ir: nossa equipe confere as melhores opções em dinheiro e em milhas para você.</p>
+<div class="caixa-rodape"><span>Preços em tempo real</span><span>Atendimento humano</span><span>Mais de 500 companhias</span></div>
 <div id="resultado" role="status"></div>
 </form>
 </div>
-<div class="legenda" id="legenda">Avião decolando sobre a praia do Rio de Janeiro ao amanhecer</div>
+<div class="slide" aria-label="Paisagens de destinos">
+<div class="foto ativa"><img class="fundo" src="https://images.pexels.com/photos/36900642/pexels-photo-36900642/free-photo-of-scenic-aerial-view-of-rio-de-janeiro-coastline.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Praia do Rio de Janeiro com mar turquesa, cidade e morro ao fundo"><img class="aviao" src="https://images.pexels.com/photos/35564545/pexels-photo-35564545.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Avião decolando ao amanhecer sobre praia do Rio de Janeiro"></div>
+<div class="foto"><img class="fundo" src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Torre Eiffel em Paris"></div>
+<div class="foto"><img class="fundo" src="https://images.pexels.com/photos/64271/queen-of-liberty-statue-of-liberty-new-york-liberty-statue-64271.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Estátua da Liberdade em Nova York"></div>
+<div class="foto"><img class="fundo" src="https://images.pexels.com/photos/27358607/pexels-photo-27358607/free-photo-of-the-view-of-the-city-of-jerusalem-from-the-top-of-a-hill.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Jerusalém"></div>
+<div class="foto"><img class="fundo" src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Coliseu de Roma"></div>
+<div class="legenda" id="legenda">Avião decolando sobre praia do Rio de Janeiro ao amanhecer</div>
+</div>
 </section>
 <section class="secao">
 <h2>Viajar bem, pagando menos</h2>
@@ -126,8 +149,8 @@ button.buscar:hover{background:#e8c766}
 <p class="intro" style="color:#cbd6e8">Simples, transparente e com acompanhamento humano.</p>
 <div class="grade">
 <article class="cartao"><h3>1. Conte o seu plano</h3><p>Informe origem, destino, datas e quantas pessoas vão viajar na caixa de busca acima.</p></article>
-<article class="cartao"><h3>2. Receba as melhores opções</h3><p>Nossa equipe compara preços em dinheiro e em milhas e apresenta as alternativas mais vantajosas.</p></article>
-<article class="cartao"><h3>3. Embarque tranquilo</h3><p>Você aprova, a gente emite a passagem e continua por perto até a sua volta.</p></article>
+<article class="cartao"><h3>2. Receba as melhores opções</h3><p>Comparamos preços em centenas de sites, em dinheiro e em milhas, e mostramos lado a lado.</p></article>
+<article class="cartao"><h3>3. Compre direto e embarque</h3><p>Você compra direto no site da companhia, sem taxas nossas, e a gente continua por perto.</p></article>
 </div>
 </div>
 </section>
@@ -141,11 +164,11 @@ button.buscar:hover{background:#e8c766}
 <a href="termos-de-uso.html">Termos de uso</a>
 <a href="politica-de-privacidade.html">Política de privacidade</a>
 </nav>
-<p>Passagens aéreas com milhas e atendimento humano para a sua próxima viagem.</p>
+<p>Compare passagens aéreas de centenas de sites num só lugar, com atendimento humano.</p>
 </footer>
 <script>
 var fotos=document.querySelectorAll('.foto');
-var legendas=['Avião decolando sobre a praia do Rio de Janeiro ao amanhecer','Torre Eiffel, Paris, França','Estátua da Liberdade, Nova York, Estados Unidos','Jerusalém','Coliseu de Roma, Itália'];
+var legendas=['Avião decolando sobre praia do Rio de Janeiro ao amanhecer','Torre Eiffel, Paris, França','Estátua da Liberdade, Nova York, Estados Unidos','Jerusalém','Coliseu de Roma, Itália'];
 var atual=0;
 setInterval(function(){
  fotos[atual].classList.remove('ativa');
@@ -153,6 +176,14 @@ setInterval(function(){
  fotos[atual].classList.add('ativa');
  document.getElementById('legenda').textContent=legendas[atual];
 },50000);
+var abas=document.querySelectorAll('.aba');
+abas.forEach(function(aba){
+ aba.addEventListener('click',function(){
+  abas.forEach(function(a){a.classList.remove('ativa');});
+  aba.classList.add('ativa');
+  document.getElementById('volta').disabled=(aba.getAttribute('data-tipo')==='so-ida');
+ });
+});
 document.getElementById('form-busca').addEventListener('submit',function(e){
  e.preventDefault();
  var origem=document.getElementById('origem').value;
@@ -162,7 +193,7 @@ document.getElementById('form-busca').addEventListener('submit',function(e){
  var passageiros=document.getElementById('passageiros').value;
  var caixa=document.getElementById('resultado');
  caixa.style.display='block';
- caixa.textContent='Recebido! Vamos procurar voos de '+origem+' para '+destino+', ida em '+ida+(volta?', volta em '+volta:'')+', para '+passageiros+' passageiro(s), comparando preços em dinheiro e em milhas. Nossa equipe de atendimento humano confirma as melhores opções com você.';
+ caixa.textContent='Recebido! Vamos comparar voos de '+origem+' para '+destino+', ida em '+ida+(volta?', volta em '+volta:'')+', para '+passageiros+', em centenas de sites. Nossa equipe de atendimento humano confirma as melhores opções com você.';
 });
 </script>
 </body>
