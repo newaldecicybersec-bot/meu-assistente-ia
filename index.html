@@ -14,7 +14,7 @@
 body{font-family:Arial,Helvetica,sans-serif;color:#17233b;background:#f6f8fb;line-height:1.5}
 a{color:inherit}
 .topo{background:#04070f;color:#fff;text-align:center;padding:18px 16px 20px;border-bottom:3px solid #c9a227}
-.logo-caixa{width:min(360px,86vw);height:118px;margin:0 auto;overflow:hidden}
+.logo-caixa{width:min(360px,86vw);height:auto;margin:0 auto;overflow:hidden}
 .logo-caixa img{width:100%;height:100%;object-fit:cover;object-position:center 46%;display:block}
 .logo-texto{color:#e8c766;letter-spacing:4px;font-weight:700;font-size:15px;margin-top:4px}
 .menu{margin-top:14px;display:flex;gap:22px;justify-content:center;flex-wrap:wrap;font-size:14px}
@@ -60,6 +60,8 @@ button.buscar:hover{background:#e8c766}
 .rodape a:hover{color:#e8c766}
 @media(max-width:900px){.campos{grid-template-columns:1fr 1fr}.grade,.destinos{grid-template-columns:1fr 1fr}.hero{min-height:720px}}
 @media(max-width:560px){.campos,.grade,.destinos{grid-template-columns:1fr}.logo-texto{letter-spacing:2px;font-size:13px}}
+.logo-caixa{width:min(320px,86vw);margin:0 auto}
+.logo-caixa img{width:100%;height:auto;display:block}
 </style>
 </head>
 <body>
