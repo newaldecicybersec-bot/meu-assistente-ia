@@ -13,28 +13,26 @@
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Arial,Helvetica,sans-serif;color:#17233b;background:#f6f8fb;line-height:1.5}
 a{color:inherit}
-.topo{position:absolute;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:6px 36px;background:rgba(5,15,34,.94);pointer-events:none}
-.logo{width:68px;text-align:center;pointer-events:auto}
-.logo img{width:68px;height:auto;display:block;mix-blend-mode:screen}
-.logo-texto{color:#e8c766;letter-spacing:1px;font-weight:700;font-size:6px;margin-top:1px;white-space:nowrap}
+.topo{position:absolute;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:8px 44px;background:rgba(5,15,34,.94);pointer-events:none}
+.logo{width:92px;text-align:center;pointer-events:auto}
+.logo img{width:92px;height:auto;display:block;mix-blend-mode:screen}
+.logo-texto{color:#e8c766;letter-spacing:1px;font-weight:700;font-size:7px;margin-top:1px;white-space:nowrap}
 .menu{display:flex;gap:28px;align-items:center;flex-wrap:wrap;justify-content:flex-end;pointer-events:auto}
 .menu a{color:#fff;text-decoration:none;font-weight:700;font-size:14px}
 .menu a:hover{color:#ffb26b}
 .menu a.botao{background:#ff6b00;color:#fff;padding:9px 18px;border-radius:999px;box-shadow:0 8px 22px rgba(0,0,0,.30)}
-.hero{position:relative;min-height:100vh;background:#07142e;overflow:hidden;padding:104px 36px 54px;color:#fff}
+.hero{position:relative;min-height:100vh;background:#07142e;overflow:hidden;padding:112px 52px 54px;color:#fff}
 .foto{position:absolute;inset:0;opacity:0;transition:opacity 1.6s ease}
 .foto.ativa{opacity:1}
 .foto img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
-.foto img.aviao{position:absolute;right:1%;top:4%;width:48%;height:44%;object-fit:cover;object-position:center;-webkit-mask-image:radial-gradient(ellipse 74% 74% at 50% 50%,black 56%,transparent 98%);mask-image:radial-gradient(ellipse 74% 74% at 50% 50%,black 56%,transparent 98%)}
-.foto img.jerusalem{object-position:74% 40%}
-.foto img.coliseu{object-position:72% 42%}
+ .foto img.referencia{transform:scale(1.65);transform-origin:80% 38%}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,20,46,.98) 0%,rgba(7,20,46,.95) 26%,rgba(7,20,46,.80) 44%,rgba(7,20,46,.42) 64%,rgba(7,20,46,.08) 84%,rgba(7,20,46,.16) 100%),linear-gradient(to top,rgba(7,20,46,.80) 0%,rgba(7,20,46,0) 42%)}
-.conteudo{position:relative;z-index:2;max-width:1180px;margin:0}
-.texto{max-width:690px}
+.conteudo{position:relative;z-index:2;max-width:1180px;margin:0 auto}
+.texto{max-width:650px}
 .selo{display:inline-block;background:#ff6b00;color:#fff;font-size:12px;font-weight:800;letter-spacing:2px;padding:8px 14px;border-radius:999px;margin-bottom:22px}
 .texto h1{font-size:clamp(42px,5vw,64px);line-height:1.06;text-shadow:0 2px 20px rgba(0,0,0,.45)}
 .texto h1 span{color:#ff7a1a}
-.texto p.sub{color:#e2eaf7;font-size:17px;margin:20px 0 6px;max-width:610px;text-shadow:0 1px 12px rgba(0,0,0,.65)}
+.texto p.sub{color:#e2eaf7;font-size:17px;margin:20px 0 6px;max-width:580px;text-shadow:0 1px 12px rgba(0,0,0,.65)}
 .numeros{display:flex;gap:38px;flex-wrap:wrap;margin:28px 0 8px}
 .numero b{display:block;font-size:34px;color:#ff7a1a;line-height:1;text-shadow:0 1px 12px rgba(0,0,0,.5)}
 .numero span{display:block;color:#e2eaf7;font-size:13px;max-width:155px;margin-top:7px;text-shadow:0 1px 10px rgba(0,0,0,.7)}
@@ -51,24 +49,19 @@ button.buscar:hover{background:#ff7d1f}
 .caixa-rodape{display:flex;gap:22px;flex-wrap:wrap;margin-top:16px;padding-top:14px;border-top:1px solid #e3eaf2;font-size:13px;color:#42526d;font-weight:700}
 .caixa-rodape span::before{content:"✓ ";color:#ff6b00;font-weight:900}
 #resultado{display:none;margin-top:14px;background:#fff4e8;border:1px solid #ffb26b;border-radius:10px;padding:14px;font-size:15px}
-.legenda{position:absolute;z-index:3;left:36px;bottom:18px;font-size:13px;color:#fff;background:rgba(0,0,0,.42);padding:6px 13px;border-radius:999px}
+.legenda{position:absolute;z-index:3;left:52px;bottom:18px;font-size:13px;color:#fff;background:rgba(0,0,0,.42);padding:6px 13px;border-radius:999px}
 .secao{max-width:1120px;margin:0 auto;padding:64px 20px}
 .secao h2{font-size:34px;text-align:center;margin-bottom:12px}
 .secao p.intro{text-align:center;color:#52627d;max-width:760px;margin:0 auto 36px}
 .grade{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .cartao{background:#fff;border-radius:16px;padding:28px;box-shadow:0 8px 28px rgba(20,35,60,.08)}
 .cartao h3{font-size:21px;margin-bottom:10px;color:#d95d00}
-.carrossel{position:relative}
-.destinos{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:18px;padding:6px 2px 18px;scrollbar-width:thin}
-.destino{flex:0 0 252px;scroll-snap-align:start;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 8px 28px rgba(20,35,60,.10)}
+.destinos{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px}
+.destino{border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 8px 28px rgba(20,35,60,.10)}
 .destino img{width:100%;height:190px;object-fit:cover;display:block}
 .destino div{padding:18px}
 .destino h3{font-size:19px;margin-bottom:6px}
 .destino p{color:#52627d;font-size:14px}
-.seta{position:absolute;top:36%;z-index:2;width:46px;height:46px;border-radius:50%;border:0;background:#ff6b00;color:#fff;font-size:28px;line-height:1;cursor:pointer;box-shadow:0 10px 26px rgba(0,0,0,.28)}
-.seta:hover{background:#ff7d1f}
-.seta.anterior{left:-16px}
-.seta.proxima{right:-16px}
 .passos{background:#07142e;color:#fff}
 .passos .cartao{background:#10244a;color:#e7edf8}
 .passos .cartao h3{color:#ff7a1a}
@@ -86,7 +79,7 @@ button.buscar:hover{background:#ff7d1f}
 .axia-online{position:absolute;right:4px;bottom:4px;width:18px;height:18px;border-radius:50%;background:#22c55e;border:3px solid #fff}
 @keyframes axia-mexe{0%,100%{transform:rotate(-5deg) translateY(0)}25%{transform:rotate(5deg) translateY(-5px)}50%{transform:rotate(-4deg) translateY(1px)}75%{transform:rotate(4deg) translateY(-3px)}}
 @keyframes axia-balao{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
-@media(max-width:980px){.hero{padding:100px 24px 48px}.topo{padding:6px 22px}.menu{display:none}.campos{grid-template-columns:1fr 1fr}button.buscar{grid-column:1/-1}.grade{grid-template-columns:1fr}.legenda{left:24px}.seta.anterior{left:2px}.seta.proxima{right:2px}.axia-balao{display:none}.axia-balao.aberto{display:block}}
+@media(max-width:980px){.hero{padding:104px 24px 48px}.topo{padding:8px 22px}.menu{display:none}.campos{grid-template-columns:1fr 1fr}button.buscar{grid-column:1/-1}.grade{grid-template-columns:1fr}.legenda{left:24px}.axia-balao{display:none}.axia-balao.aberto{display:block}}
 @media(max-width:560px){.campos{grid-template-columns:1fr}.numeros{gap:20px}}
 </style>
 </head>
@@ -103,12 +96,11 @@ button.buscar:hover{background:#ff7d1f}
 </header>
 <main>
 <section class="hero">
-<div class="foto ativa"><img src="https://images.pexels.com/photos/36900642/pexels-photo-36900642/free-photo-of-scenic-aerial-view-of-rio-de-janeiro-coastline.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920" alt="Praia do Rio de Janeiro com mar turquesa, cidade e Pão de Açúcar"><img class="aviao" src="https://images.pexels.com/photos/19331892/pexels-photo-19331892/free-photo-of-american-airlines-plane-ascending-on-clear-sky.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1400" alt="Avião da American Airlines sobrevoando o Pão de Açúcar e a praia do Rio de Janeiro"></div>
+<div class="foto ativa"><img class="referencia" src="1000114971_2_d3yc.jpg" alt="Avião no alto à direita decolando sobre praia do Rio de Janeiro ao amanhecer"></div>
 <div class="foto"><img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&amp;fit=crop&amp;w=1920&amp;q=80" alt="Torre Eiffel em Paris"></div>
-<div class="foto"><img src="https://images.pexels.com/photos/3554594/pexels-photo-3554594.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920" alt="Estátua da Liberdade em Nova York"></div>
-<div class="foto"><img class="jerusalem" src="https://images.pexels.com/photos/38431289/pexels-photo-38431289/free-photo-of-historic-old-city-of-jerusalem-with-dome-of-the-rock.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920" alt="Muralhas de Jerusalém com a cúpula dourada"></div>
-<div class="foto"><img class="coliseu" src="https://images.pexels.com/photos/15562413/pexels-photo-15562413/free-photo-of-wide-angle-shot-of-colosseum-in-rome-italy-during-sunset.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920" alt="Coliseu de Roma ao entardecer"></div>
-<div class="foto"><img src="https://images.pexels.com/photos/10205938/pexels-photo-10205938/free-photo-of-aerial-view-of-christ-the-redeemer-statue-at-sunset.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920" alt="Cristo Redentor no Rio de Janeiro"></div>
+<div class="foto"><img src="https://images.pexels.com/photos/64271/queen-of-liberty-statue-of-liberty-new-york-liberty-statue-64271.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Estátua da Liberdade em Nova York"></div>
+<div class="foto"><img src="https://images.pexels.com/photos/27358607/pexels-photo-27358607/free-photo-of-the-view-of-the-city-of-jerusalem-from-the-top-of-a-hill.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920" alt="Jerusalém"></div>
+<div class="foto"><img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&amp;fit=crop&amp;w=1920&amp;q=80" alt="Coliseu de Roma"></div>
 <div class="conteudo">
 <div class="texto">
 <span class="selo">MELHORES PREÇOS EM SEGUNDOS</span>
@@ -138,7 +130,7 @@ button.buscar:hover{background:#ff7d1f}
 <div id="resultado" role="status"></div>
 </form>
 </div>
-<div class="legenda" id="legenda">Avião sobrevoando o Pão de Açúcar e a praia do Rio de Janeiro</div>
+<div class="legenda" id="legenda">Avião decolando sobre praia do Rio de Janeiro ao amanhecer</div>
 </section>
 <section class="secao">
 <h2>Viajar bem, pagando menos</h2>
@@ -151,20 +143,13 @@ button.buscar:hover{background:#ff7d1f}
 </section>
 <section class="secao" id="destinos">
 <h2>Destinos que inspiram</h2>
-<p class="intro">Do Rio a Paris, de Nova York a Jerusalém, Roma, China e Egito: use as setinhas para ver mais destinos e diga o destino dos seus sonhos.</p>
-<div class="carrossel">
-<button class="seta anterior" type="button" id="destinos-anterior" aria-label="Destinos anteriores">‹</button>
-<div class="destinos" id="destinos-lista">
+<p class="intro">Do Rio a Paris, de Nova York a Jerusalém e Roma: diga o destino dos seus sonhos e a gente monta o caminho.</p>
+<div class="destinos">
 <article class="destino"><img src="https://images.pexels.com/photos/36900642/pexels-photo-36900642/free-photo-of-scenic-aerial-view-of-rio-de-janeiro-coastline.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Praia do Rio de Janeiro"><div><h3>Rio de Janeiro</h3><p>Praia, sol e a Cidade Maravilhosa esperando por você.</p></div></article>
 <article class="destino"><img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Torre Eiffel em Paris"><div><h3>Paris</h3><p>A Torre Eiffel e as ruas mais charmosas da Europa.</p></div></article>
-<article class="destino"><img src="https://images.pexels.com/photos/3554594/pexels-photo-3554594.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Estátua da Liberdade em Nova York"><div><h3>Nova York</h3><p>A Estátua da Liberdade e a cidade que nunca dorme.</p></div></article>
-<article class="destino"><img src="https://images.pexels.com/photos/38431289/pexels-photo-38431289/free-photo-of-historic-old-city-of-jerusalem-with-dome-of-the-rock.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Muralhas de Jerusalém com a cúpula dourada"><div><h3>Jerusalém</h3><p>As muralhas e a cúpula dourada da Cidade Santa.</p></div></article>
-<article class="destino"><img src="https://images.pexels.com/photos/15562413/pexels-photo-15562413/free-photo-of-wide-angle-shot-of-colosseum-in-rome-italy-during-sunset.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Coliseu de Roma"><div><h3>Roma</h3><p>O Coliseu e séculos de história em cada esquina.</p></div></article>
-<article class="destino"><img src="https://images.pexels.com/photos/10205938/pexels-photo-10205938/free-photo-of-aerial-view-of-christ-the-redeemer-statue-at-sunset.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Cristo Redentor"><div><h3>Cristo Redentor</h3><p>O Cristo de braços abertos sobre o Rio de Janeiro.</p></div></article>
-<article class="destino"><img src="https://images.pexels.com/photos/19031655/pexels-photo-19031655/free-photo-of-great-wall-of-china-on-mountain-ridge.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Muralha da China"><div><h3>Muralha da China</h3><p>A Grande Muralha serpenteando pelas montanhas.</p></div></article>
-<article class="destino"><img src="https://images.pexels.com/photos/29390088/pexels-photo-29390088/free-photo-of-three-pyramids-of-giza-against-blue-sky.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Pirâmides do Egito"><div><h3>Pirâmides do Egito</h3><p>As pirâmides de Gizé sob o céu azul do deserto.</p></div></article>
-</div>
-<button class="seta proxima" type="button" id="destinos-proxima" aria-label="Próximos destinos">›</button>
+<article class="destino"><img src="https://images.pexels.com/photos/64271/queen-of-liberty-statue-of-liberty-new-york-liberty-statue-64271.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Estátua da Liberdade em Nova York"><div><h3>Nova York</h3><p>A Estátua da Liberdade e a cidade que nunca dorme.</p></div></article>
+<article class="destino"><img src="https://images.pexels.com/photos/27358607/pexels-photo-27358607/free-photo-of-the-view-of-the-city-of-jerusalem-from-the-top-of-a-hill.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Jerusalém"><div><h3>Jerusalém</h3><p>História e fé na Cidade Santa, um destino inesquecível.</p></div></article>
+<article class="destino"><img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Coliseu de Roma"><div><h3>Roma</h3><p>O Coliseu e séculos de história em cada esquina.</p></div></article>
 </div>
 </section>
 <section class="passos" id="como-funciona">
@@ -197,7 +182,7 @@ button.buscar:hover{background:#ff7d1f}
 </div>
 <script>
 var fotos=document.querySelectorAll('.foto');
-var legendas=['Avião sobrevoando o Pão de Açúcar e a praia do Rio de Janeiro','Torre Eiffel, Paris, França','Estátua da Liberdade, Nova York, Estados Unidos','Muralhas de Jerusalém com a cúpula dourada','Coliseu de Roma, Itália','Cristo Redentor, Rio de Janeiro'];
+var legendas=['Avião decolando sobre praia do Rio de Janeiro ao amanhecer','Torre Eiffel, Paris, França','Estátua da Liberdade, Nova York, Estados Unidos','Jerusalém','Coliseu de Roma, Itália'];
 var atual=0;
 setInterval(function(){
  fotos[atual].classList.remove('ativa');
@@ -223,12 +208,6 @@ document.getElementById('buscar').addEventListener('submit',function(e){
  var caixa=document.getElementById('resultado');
  caixa.style.display='block';
  caixa.textContent='Recebido! Vamos comparar voos de '+origem+' para '+destino+', ida em '+ida+(volta?', volta em '+volta:'')+', para '+passageiros+', em centenas de sites. Nossa equipe de atendimento humano confirma as melhores opções com você.';
-});
-document.getElementById('destinos-anterior').addEventListener('click',function(){
- document.getElementById('destinos-lista').scrollBy({left:-560,behavior:'smooth'});
-});
-document.getElementById('destinos-proxima').addEventListener('click',function(){
- document.getElementById('destinos-lista').scrollBy({left:560,behavior:'smooth'});
 });
 document.getElementById('axia-botao').addEventListener('click',function(){
  document.getElementById('axia-balao').classList.toggle('aberto');
