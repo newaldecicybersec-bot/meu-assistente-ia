@@ -69,11 +69,26 @@ button.buscar:hover{background:#ff7d1f}
 .passos{background:#07142e;color:#fff}
 .passos .cartao{background:#10244a;color:#e7edf8}
 .passos .cartao h3{color:#ff7a1a}
-.rodape{background:#050f22;color:#cbd6e8;text-align:center;padding:42px 20px}
-.rodape .logo-texto{font-size:13px;letter-spacing:4px;margin-bottom:16px}
-.rodape nav{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-bottom:16px}
-.rodape a{text-decoration:none}
+.alertas{background:#050f22;color:#fff;padding:56px 20px}
+.alertas-caixa{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:34px}
+.alertas-foto{width:190px;height:190px;flex:0 0 auto;border:4px solid #e11d2e;border-radius:22px;overflow:hidden;background:#07142e}
+.alertas-foto img{width:100%;height:100%;object-fit:cover;display:block}
+.alertas-texto{flex:1}
+.alertas-texto h2{font-size:34px;line-height:1.15;margin-bottom:12px}
+.alertas-texto p{color:#cbd6e8;font-size:17px;max-width:640px}
+.alertas-botao{background:#e11d2e;color:#fff;text-decoration:none;font-weight:800;font-size:17px;padding:16px 28px;border-radius:12px;white-space:nowrap;box-shadow:0 12px 30px rgba(225,29,46,.35)}
+.alertas-botao:hover{background:#f02a3c}
+.rodape{background:#030a1a;color:#cbd6e8;padding:52px 20px 34px}
+.rodape-grade{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:44px}
+.rodape-logo{width:120px;text-align:center;margin-bottom:16px}
+.rodape-logo img{width:120px;height:auto;display:block;mix-blend-mode:screen}
+.rodape-logo .logo-texto{font-size:9px}
+.rodape-marca p{color:#9fb0c9;max-width:430px;font-size:15px}
+.rodape h3{color:#fff;font-size:13px;letter-spacing:3px;margin-bottom:16px}
+.rodape nav{display:flex;flex-direction:column;gap:12px}
+.rodape a{text-decoration:none;color:#cbd6e8}
 .rodape a:hover{color:#ffb26b}
+.rodape-aviso{max-width:1120px;margin:38px auto 0;padding-top:22px;border-top:1px solid #1b2c4d;color:#8fa2bf;font-size:13px;line-height:1.7}
 .axia{position:fixed;right:22px;bottom:22px;z-index:60;display:flex;align-items:flex-end;gap:12px}
 .axia-balao{background:#fff;color:#17233b;border-radius:16px 16px 4px 16px;box-shadow:0 14px 36px rgba(0,0,0,.30);padding:14px 16px;width:248px;font-size:14px;animation:axia-balao 3.2s ease-in-out infinite}
 .axia-balao b{display:block;color:#07142e;margin-bottom:4px}
@@ -83,7 +98,7 @@ button.buscar:hover{background:#ff7d1f}
 .axia-online{position:absolute;right:4px;bottom:4px;width:18px;height:18px;border-radius:50%;background:#22c55e;border:3px solid #fff}
 @keyframes axia-mexe{0%,100%{transform:rotate(-5deg) translateY(0)}25%{transform:rotate(5deg) translateY(-5px)}50%{transform:rotate(-4deg) translateY(1px)}75%{transform:rotate(4deg) translateY(-3px)}}
 @keyframes axia-balao{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
-@media(max-width:980px){.hero{padding:104px 24px 48px}.topo{padding:8px 22px}.menu{display:none}.campos{grid-template-columns:1fr 1fr}button.buscar{grid-column:1/-1}.grade{grid-template-columns:1fr}.legenda{left:24px}.axia-balao{display:none}.axia-balao.aberto{display:block}}
+@media(max-width:980px){.hero{padding:104px 24px 48px}.topo{padding:8px 22px}.menu{display:none}.campos{grid-template-columns:1fr 1fr}button.buscar{grid-column:1/-1}.grade{grid-template-columns:1fr}.legenda{left:24px}.axia-balao{display:none}.axia-balao.aberto{display:block}.alertas-caixa{flex-direction:column;text-align:center}.alertas-texto p{margin:0 auto}.rodape-grade{grid-template-columns:1fr}}
 @media(max-width:560px){.campos{grid-template-columns:1fr}.numeros{gap:20px}}
 </style>
 </head>
@@ -167,17 +182,41 @@ button.buscar:hover{background:#ff7d1f}
 </div>
 </div>
 </section>
+<section class="alertas" id="alertas">
+<div class="alertas-caixa">
+<div class="alertas-foto"><img src="logo_axia.png" alt="Axia"></div>
+<div class="alertas-texto">
+<h2>Receba alertas quando o preço do seu voo cair</h2>
+<p>O AxyIA vigia suas rotas favoritas e avisa você — antes que o preço suba de novo.</p>
+</div>
+<a class="alertas-botao" href="#buscar">Quero alertas de preço</a>
+</div>
+</section>
 </main>
 <footer class="rodape">
-<div class="logo-texto">MEU ASSISTENTE VIAGENS IA</div>
+<div class="rodape-grade">
+<div class="rodape-marca">
+<div class="rodape-logo"><img src="logo-voe.png" alt="Logomarca VOE dourada"><div class="logo-texto">MEU ASSISTENTE VIAGENS</div></div>
+<p>Comparador de passagens aéreas para o Brasil e o mundo. Você busca, compara e compra onde quiser.</p>
+</div>
+<div>
+<h3>NAVEGAR</h3>
 <nav>
-<a href="quem-somos.html">Quem somos</a>
-<a href="fale-conosco.html">Fale conosco</a>
-<a href="perguntas-frequentes.html">Perguntas frequentes</a>
-<a href="termos-de-uso.html">Termos de uso</a>
-<a href="politica-de-privacidade.html">Política de privacidade</a>
+<a href="#buscar">Resultados</a>
+<a href="#como-funciona">Como funciona</a>
+<a href="#alertas">Alertas de preço</a>
 </nav>
-<p>Compare passagens aéreas de centenas de sites num só lugar, com atendimento humano.</p>
+</div>
+<div>
+<h3>LEGAL</h3>
+<nav>
+<a href="termos-de-uso.html">Termos de Uso</a>
+<a href="politica-de-privacidade.html">Privacidade (LGPD)</a>
+<a href="fale-conosco.html">Contato</a>
+</nav>
+</div>
+</div>
+<p class="rodape-aviso">Aviso: somos um comparador de preços. Não vendemos passagens aéreas e não emitimos bilhetes — a compra é feita diretamente no site da companhia aérea ou da agência parceira, sob os termos dela. Os preços exibidos são informativos e podem mudar até a finalização da compra.</p>
 </footer>
 <div class="axia">
 <div class="axia-balao aberto" id="axia-balao"><b>Axia · atendimento 24h</b>Olá! Posso ajudar na sua pesquisa de passagens?<br><button type="button" id="axia-pesquisar">Pesquisar passagens</button></div>
