@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cadastro de alertas de preço — VOE Meu Assistente Viagens IA</title><style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:Arial,Helvetica,sans-serif;background:#f6f8fb;color:#17233b;line-height:1.7}header{background:#ffffff;padding:14px 22px}nav{max-width:1040px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}.logo{color:#c9873a;font-weight:800;text-decoration:none;letter-spacing:1px}nav .links{display:flex;gap:20px;flex-wrap:wrap}nav a{color:#17233b;text-decoration:none;font-weight:700}nav a:hover{color:#ff6b00}.botao{background:#ff6b00;padding:9px 18px;border-radius:999px}main{max-width:900px;margin:0 auto;padding:56px 22px}h1{font-size:38px;margin-bottom:20px}h2{color:#ff7a1a;font-size:24px;margin:32px 0 12px}p,li{color:#4a5866;font-size:17px;margin-bottom:14px}ul{margin-left:24px}.card{background:#ffffff;border:1px solid #e2e8f2;border-radius:16px;padding:28px;margin:24px 0}a{color:#ff6b00}.enviar{display:inline-block;background:#ff6b00;color:#fff;text-decoration:none;font-weight:800;padding:13px 24px;border-radius:10px}footer{background:#030a1a;text-align:center;padding:34px 20px;color:#8fa2bf;font-size:14px}</style>
+<style>
+.campo{margin:14px 0} .campo label{font-weight:700;color:#17233b;display:block;margin-bottom:6px}
+.campo input{width:100%;padding:12px 14px;border:1px solid #d7dfea;border-radius:10px;font-size:16px}
+.enviar{margin-top:18px}
+</style></head>
+<body><header><nav><a class="logo" href="index.html">VOE — MEU ASSISTENTE VIAGENS IA</a><div class="links"><a href="index.html#buscar">Buscar voos</a><a href="index.html#servicos">Serviços</a><a href="index.html#alertas">Alertas de preço</a><a href="quem-somos.html">Quem somos</a><a class="botao" href="index.html">Início</a></div></nav></header>
+<main><h1>Quero alertas de preço</h1>
+<div class="card"><h2>Cadastre seu e-mail e WhatsApp</h2>
+<p>A Axia vigia suas rotas favoritas e avisa você — pelo e-mail ou WhatsApp — antes que o preço suba de novo.</p>
+<form onsubmit="montaMensagem(event)">
+<div class="campo"><label for="nome">Seu nome</label><input id="nome" type="text" required placeholder="Como podemos te chamar"></div>
+<div class="campo"><label for="email">Seu e-mail</label><input id="email" type="email" required placeholder="voce@email.com"></div>
+<div class="campo"><label for="zap">Seu WhatsApp</label><input id="zap" type="tel" required placeholder="(00) 00000-0000"></div>
+<div class="campo"><label for="rota">Rota e datas que quer acompanhar</label><input id="rota" type="text" placeholder="Ex.: São Paulo para Paris, 10 a 20 de março"></div>
+<button class="enviar" type="submit">Quero meus alertas</button>
+</form></div>
+<h2>Como funciona</h2>
+<ul>
+<li><strong>1.</strong> Você cadastra a rota aqui.</li>
+<li><strong>2.</strong> A Axia monitora o preço 24 horas por dia.</li>
+<li><strong>3.</strong> Você recebe o aviso no e-mail ou WhatsApp quando o preço cair.</li>
+</ul>
+</main>
+<footer><p>VOE — Meu Assistente Viagens IA © 2026. Comparador de passagens aéreas para o Brasil e o mundo.</p></footer>
+<script>
+function montaMensagem(e){
+  e.preventDefault();
+  var nome=document.getElementById('nome').value;
+  var email=document.getElementById('email').value;
+  var zap=document.getElementById('zap').value;
+  var rota=document.getElementById('rota').value;
+  var msg='Quero alertas de preço!%0A%0ANome: '+encodeURIComponent(nome)+'%0AE-mail: '+encodeURIComponent(email)+'%0AWhatsApp: '+encodeURIComponent(zap)+'%0ARota/datas: '+encodeURIComponent(rota);
+  window.open('https://wa.me/554788715824?text='+msg,'_blank');
+}
+</script>
+</body></html>
